@@ -1,0 +1,35 @@
+# --- Dossiers de construction (Auto-générés et très lourds) ---
+.gradle/
+build/
+app/build/
+bin/
+gen/
+
+# --- Fichiers de configuration locale (Spécifiques à ton PC) ---
+local.properties
+.idea/caches/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetDropDown.xml
+*.iml
+
+# --- Fichiers de log et captures ---
+captures/
+*.log
+
+# --- Fichiers de sortie (APK, etc.) ---
+*.apk
+*.ap_
+*.dex
+*.class
+
+# --- Système d'exploitation ---
+.DS_Store
+Thumbs.db
+
+# --- Dossiers temporaires Android Studio ---
+.externalNativeBuild/
+.cxx/
+.navigation/
